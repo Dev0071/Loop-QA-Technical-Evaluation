@@ -1,0 +1,47 @@
+{
+  "description": "Data-driven definitions for the Asana-like board test suite. Each entry is a self-contained scenario. Adding a new test case is as simple as appending an object here — no test code changes required.",
+  "cases": [
+    {
+      "id": "TC1",
+      "project": "Web Application",
+      "column": "To Do",
+      "card": "Implement user authentication",
+      "tags": ["Feature", "High Priority"]
+    },
+    {
+      "id": "TC2",
+      "project": "Web Application",
+      "column": "To Do",
+      "card": "Fix navigation bug",
+      "tags": ["Bug"]
+    },
+    {
+      "id": "TC3",
+      "project": "Web Application",
+      "column": "In Progress",
+      "card": "Design system updates",
+      "tags": ["Design"]
+    },
+    {
+      "id": "TC4",
+      "project": "Mobile Application",
+      "column": "To Do",
+      "card": "Push notification system",
+      "tags": ["Feature"]
+    },
+    {
+      "id": "TC5",
+      "project": "Mobile Application",
+      "column": "In Progress",
+      "card": "Offline mode",
+      "tags": ["Feature", "High Priority"]
+    },
+    {
+      "id": "TC6",
+      "project": "Mobile Application",
+      "column": "Done",
+      "card": "App icon design",
+      "tags": ["Design"]
+    }
+  ]
+}
